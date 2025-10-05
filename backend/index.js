@@ -8,7 +8,8 @@ import authRouter from './routes/auth.js';
 import groupsRouter from './routes/groups.js';
 
 const app = express();
-app.use(cors({ origin: process.env.CLIENT_ORIGIN }));
+
+app.use(cors({ origin: process.env.CLIENT_ORIGIN, methods: ['GET', 'POST', 'PUT', 'DELETE'] }));
 app.use(express.json());
 app.use(morgan('dev'));
 
