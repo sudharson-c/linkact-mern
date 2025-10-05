@@ -17,8 +17,8 @@ import {
 } from "@chakra-ui/react";
 
 export default function Login() {
-  const [email, setEmail] = useState("test@example.com");
-  const [password, setPassword] = useState("password");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const nav = useNavigate();
   const loc = useLocation();
